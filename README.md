@@ -1,2 +1,2 @@
 # Testing
-mema
+ System.out.prinntln("Hi!");
